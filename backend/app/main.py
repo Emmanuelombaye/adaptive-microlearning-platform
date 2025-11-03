@@ -1,3 +1,7 @@
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 from backend.app.api.routes import users, courses, quizzes, recommendations
 
